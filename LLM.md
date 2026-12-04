@@ -7,8 +7,8 @@ Centralized mock utilities and helpers for the Lux ecosystem. - **GoMock utiliti
 ## Package Information
 
 - **Type**: go
-- **Module**: github.com/luxfi/mock
-- **Repository**: github.com/luxfi/mock
+- **Module**: lux.network/mock
+- **Repository**: lux.network/mock
 
 ## Directory Structure
 
@@ -42,7 +42,7 @@ go test -v ./...
 ## Integration with Lux Ecosystem
 
 This package is part of the Lux blockchain ecosystem. See the main documentation at:
-- GitHub: https://github.com/luxfi
+- GitHub: https://github.com/luxdao
 - Docs: https://docs.lux.network
 
 ---

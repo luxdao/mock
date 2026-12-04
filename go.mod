@@ -1,4 +1,4 @@
-module github.com/luxfi/mock
+module lux.network/mock
 
 go 1.27.1
 

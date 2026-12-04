@@ -2,7 +2,7 @@
 
 # Lux Mock Library
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/mock&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/mock&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/mock&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/mock&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/mock&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/mock&ref=main&action=deploy)
 
 Centralized mock utilities and helpers for the Lux ecosystem.
 
@@ -15,14 +15,14 @@ Centralized mock utilities and helpers for the Lux ecosystem.
 ## Installation
 
 ```bash
-go get github.com/luxfi/mock
+go get lux.network/mock
 ```
 
 ## Usage
 
 ```go
 import (
-    "github.com/luxfi/mock/gomock"
+    "lux.network/mock/gomock"
 )
 
 func TestExample(t *testing.T) {
